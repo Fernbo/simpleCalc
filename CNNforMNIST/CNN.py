@@ -1,0 +1,1 @@
+print("implementing a CNN to read integers in the MNIST dataset.")
